@@ -1,0 +1,262 @@
+.headerbg {
+    background-image: url('../image/possible.jpg');
+    background-size: cover;
+}
+ .font-bold{
+        font-weight: 700;
+    }
+.text-2xl{
+        font-size: 1.5rem; /* 24px */
+        line-height: 2rem; /* 32px */
+    }
+
+.text-5xl{
+    font-size: 3rem; /* 48px */
+    line-height: 1;
+}
+
+.card{
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    border-radius: 5%;
+    padding: 15px;
+    margin: 25px;
+}
+
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.mt-16{
+  margin-top: 4rem; /* 64px */
+}
+
+.mb-36{
+  margin-bottom: 9rem; /* 144px */
+}
+.mt-36{
+  margin-top: 9rem; /* 144px */
+} 
+.font-extrabold{
+  font-weight: 800;
+}
+
+.p-4{
+  padding: 1rem; /* 16px */
+}
+
+.p-8{
+  padding: 2rem; /* 32px */
+}
+.p-5{	padding: 1.25rem; /* 20px */}
+
+.bg-slate-50{
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}
+
+.m-8{
+  	margin: 2rem; /* 32px */
+}
+
+.bg-slate-200{
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1)); 
+}
+.text-blue-700{
+  	color: rgb(29 78 216 / var(--tw-text-opacity, 1));
+}
+.text-3xl{
+  font-size: 1.875rem; /* 30px */
+line-height: 2.25rem; /* 36px */
+}
+.m-4{
+  margin: 1rem; /* 16px */
+}
+.bg-transparent{
+  background-color: transparent;
+}
+.bg-blue-400{
+  background-color: rgb(96 165 250 / var(--tw-bg-opacity, 1));
+}
+.bg-current{
+  background-color: currentColor;
+}
+
+.text-7xl{
+  font-size: 4.5rem; /* 72px */
+  line-height: 1;
+}
+.text-6xl{
+  font-size: 3.75rem; /* 60px */
+  line-height: 1;
+}
+.w-3\/4{
+  width: 75%;
+}
+
+.h-fit{
+  height: fit-content;
+}
+.bg-white{
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+.w-96{
+  width: 24rem; /* 384px */
+}
+.h-72{
+  height: 18rem; /* 288px */
+}
+.mt-8{
+  margin-top: 2rem; /* 32px */
+}
+.rounded-lg{
+  border-radius: 0.5rem; /* 8px */
+}
+.shadow-lg{
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+.bg-gray-800{
+  background-color: rgb(31 41 55 / var(--tw-bg-opacity, 1));
+}
+.p-8{
+  padding: 2rem; /* 32px */
+}
+.container{
+  	width: 100%;
+}
+.justify-between{
+  justify-content: space-between;
+}
+.mb-4{
+  margin-bottom: 1rem; /* 16px */
+}
+.mb-0{
+  margin-bottom: 0px;
+}
+.text-gray-400{
+  --tw-text-opacity: 1;
+  color: rgb(156 163 175 / var(--tw-text-opacity, 1));
+}
+.hover:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.mt-8{
+  margin-top: 2rem; /* 32px */
+}
+.text-center{
+  text-align: center;
+}
+.text-gray-500{
+  --tw-text-opacity: 1;
+  color: rgb(107 114 128 / var(--tw-text-opacity, 1));
+}
+.w-11\/12{
+  width: 91.666667%;
+}
+
+.border-slate-500{
+    border-color: rgb(100 116 139 / var(--tw-border-opacity, 1));
+}
+
+.price_box{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    background-color: #172030;
+    width: 450px;
+    height: 600px;
+    border: 2px solid black;
+    margin: 15px;
+    border-radius: 10px;
+    color:black;
+    align-content: space-between;
+    
+}
+
+.text-7xl{
+    font-size: 4.5rem; /* 72px */
+    line-height: 1;
+}
+
+.text-9xl{
+    font-size: 6rem; /* 96px */
+    line-height: 1;
+}
+
+.funny_colorbg1{
+  background-color: #101828;
+}
+
+.text-slate-300{
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1));
+}
+
+.bg-blue-950{
+  background-color: rgb(13 42 148 / var(--tw-bg-opacity, 1));
+}
+
+.bg-custom-1{
+  background-color: #101828;
+}
+.bg-custom-2{
+  background-color: #172030;
+}
+
+.text-slate-500{
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+}
+
+.m-5{
+  margin: 1.25rem; /* 20px */
+}
+
+.border-indigo-800{
+  border-color: rgb(67 56 202 / var(--tw-border-opacity, 1));
+}
+.text-indigo-800{
+  --tw-text-opacity: 1;
+  color: rgb(67 56 202 / var(--tw-text-opacity, 1));
+}
+.bg-indigo-800{
+  background-color: rgb(67 56 202 / var(--tw-bg-opacity, 1));
+}
+
+.ml-8{
+  margin-left: 2rem; /* 32px */
+}
+
+.ml-12{
+  margin-left: 3rem; /* 48px */
+}
+
+.w-half{
+  width: 50%;
+}
+
+.ml-52{
+  margin-left: 13rem; /* 208px */
+}
+
+.bg-slate-400{
+  background-color: rgb(148 163 184 / var(--tw-bg-opacity, 1));
+}
+
+.bg-custom-3{
+  background-color: #1c2433;
+}
+
+.border-slate-500{
+  border-color: rgb(100 116 139 / var(--tw-border-opacity, 1));
+}
+
+.w-400px{
+  width: 400px;
+} 
+.w-full{
+  width: 100%;
+}
+
